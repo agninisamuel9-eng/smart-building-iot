@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Building IoT - Hôtel intelligent
 
 Plateforme de surveillance et d'analyse d'un réseau IoT dans un hôtel (simulation).
@@ -30,3 +31,7 @@ Plateforme de surveillance et d'analyse d'un réseau IoT dans un hôtel (simulat
     docker compose up -d
     cd firmware && pio run
     python scripts/monitor.py         # depuis la racine
+=======
+# smart-building-iot
+plateforme Cloud intelligente de surveillance et d'analyse prédictive d'un réseau IoT de bâtiment intelligent ( cas d'un hôtel de deux étage )
+>>>>>>> 5117b9c2d6be8dbdeda578303db9b357e38226be
