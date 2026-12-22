@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "../../.pio/build/f1-reception/firmware.bin"
+elf = "../../.pio/build/f1-reception/firmware.elf"

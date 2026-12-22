@@ -1,0 +1,8 @@
+.env
+firmware/include/secrets.h
+firmware/.pio/
+.venv/
+__pycache__/
+broker/config/passwordfile
+broker/data/*
+!broker/data/.gitkeep

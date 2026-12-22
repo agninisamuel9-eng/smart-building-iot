@@ -1,0 +1,6 @@
+# Chaque capteur (nom d'utilisateur = device_id) n'écrit que sur ses propres topics
+pattern write hotel/+/+/+/%u/telemetry
+pattern write hotel/+/+/+/%u/status
+
+user collector
+topic read hotel/#

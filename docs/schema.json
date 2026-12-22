@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["building_id","floor_id","zone_id","device_id","sequence","temperature","humidity","presence","timestamp"],
+  "properties": {
+    "building_id": {"const": "hotel-abj"},
+    "floor_id": {"enum": ["F1","F2"]},
+    "zone_id": {"enum": ["reception","chambre-101","chambre-201","couloir-2"]},
+    "device_id": {"type": "string", "pattern": "^esp32-f[12]-[a-z0-9]+$"},
+    "sequence": {"type": "integer", "minimum": 1},
+    "temperature": {"type": "number", "minimum": -40, "maximum": 80},
+    "humidity": {"type": "number", "minimum": 0, "maximum": 100},
+    "presence": {"type": "boolean"},
+    "timestamp": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"}
+  }
+}
